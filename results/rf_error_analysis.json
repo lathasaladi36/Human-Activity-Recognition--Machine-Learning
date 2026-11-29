@@ -1,0 +1,160 @@
+{
+  "n_windows": 2947,
+  "n_errors": 213,
+  "error_rate": 0.07227689175432643,
+  "confusion_matrix": [
+    [
+      483,
+      8,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      44,
+      421,
+      6,
+      0,
+      0,
+      0
+    ],
+    [
+      18,
+      37,
+      365,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      437,
+      54,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      41,
+      491,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      537
+    ]
+  ],
+  "strongest_misclassifications": [
+    {
+      "true_label": 4,
+      "predicted_label": 5,
+      "count": 54,
+      "true_activity": "SITTING",
+      "predicted_activity": "STANDING"
+    },
+    {
+      "true_label": 2,
+      "predicted_label": 1,
+      "count": 44,
+      "true_activity": "WALKING_UPSTAIRS",
+      "predicted_activity": "WALKING"
+    },
+    {
+      "true_label": 5,
+      "predicted_label": 4,
+      "count": 41,
+      "true_activity": "STANDING",
+      "predicted_activity": "SITTING"
+    },
+    {
+      "true_label": 3,
+      "predicted_label": 2,
+      "count": 37,
+      "true_activity": "WALKING_DOWNSTAIRS",
+      "predicted_activity": "WALKING_UPSTAIRS"
+    },
+    {
+      "true_label": 3,
+      "predicted_label": 1,
+      "count": 18,
+      "true_activity": "WALKING_DOWNSTAIRS",
+      "predicted_activity": "WALKING"
+    },
+    {
+      "true_label": 1,
+      "predicted_label": 2,
+      "count": 8,
+      "true_activity": "WALKING",
+      "predicted_activity": "WALKING_UPSTAIRS"
+    },
+    {
+      "true_label": 2,
+      "predicted_label": 3,
+      "count": 6,
+      "true_activity": "WALKING_UPSTAIRS",
+      "predicted_activity": "WALKING_DOWNSTAIRS"
+    },
+    {
+      "true_label": 1,
+      "predicted_label": 3,
+      "count": 5,
+      "true_activity": "WALKING",
+      "predicted_activity": "WALKING_DOWNSTAIRS"
+    }
+  ],
+  "per_participant": {
+    "2": {
+      "n_windows": 302,
+      "n_errors": 16,
+      "error_rate": 0.052980132450331126
+    },
+    "4": {
+      "n_windows": 317,
+      "n_errors": 20,
+      "error_rate": 0.06309148264984227
+    },
+    "9": {
+      "n_windows": 288,
+      "n_errors": 45,
+      "error_rate": 0.15625
+    },
+    "10": {
+      "n_windows": 294,
+      "n_errors": 47,
+      "error_rate": 0.1598639455782313
+    },
+    "12": {
+      "n_windows": 320,
+      "n_errors": 12,
+      "error_rate": 0.0375
+    },
+    "13": {
+      "n_windows": 327,
+      "n_errors": 14,
+      "error_rate": 0.04281345565749235
+    },
+    "18": {
+      "n_windows": 364,
+      "n_errors": 41,
+      "error_rate": 0.11263736263736264
+    },
+    "20": {
+      "n_windows": 354,
+      "n_errors": 17,
+      "error_rate": 0.0480225988700565
+    },
+    "24": {
+      "n_windows": 381,
+      "n_errors": 1,
+      "error_rate": 0.0026246719160104987
+    }
+  }
+}
