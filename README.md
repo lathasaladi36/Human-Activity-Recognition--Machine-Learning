@@ -12,7 +12,16 @@ See the proposal for the full protocol. In short:
 
 ## Setup
 
-1. Download the UCI HAR dataset and place the `UCI HAR Dataset` folder inside `data/`, so the path is `data/UCI HAR Dataset/train/X_train.txt`. The `data/` folder is gitignored and must not be committed.
+1. Download and extract the dataset from the official UCI archive:
+
+```bash
+python scripts/setup_data.py
+```
+
+The script installs `data/UCI HAR Dataset/` and skips the download if the
+required dataset files are already present. The data directory is gitignored;
+each person running the project downloads their own copy.
+
 2. Create an environment and install the pinned versions:
 
 ```bash
@@ -40,6 +49,9 @@ reports/                    proposal and final report
 
 Run scripts from the repo root, for example `python -m src.knn_pipeline`.
 Run the focused PCA checks with `python -m unittest discover -s tests`.
+The random forest and PCA-SVM pipelines can also be run with
+`python -m src.random_forest_pipeline` and `python -m src.svm_pca_pipeline`.
+Run `python -m src.focused_study` after the PCA-SVM pipeline.
 
 ## Reproducibility
 
