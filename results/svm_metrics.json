@@ -1,0 +1,166 @@
+{
+  "model": "PCA + RBF-SVM",
+  "seed": 42,
+  "best_params": {
+    "C": 10.0,
+    "gamma": "scale",
+    "n_components": 200
+  },
+  "C_selected_on": "full-feature SVM (no PCA), grouped 7-fold CV",
+  "cv_macro_f1_mean": 0.9315203342466088,
+  "cv_macro_f1_std": 0.023496603359598685,
+  "cv_fold_validation_participants": [
+    [
+      15,
+      22,
+      25
+    ],
+    [
+      3,
+      8,
+      21
+    ],
+    [
+      14,
+      26,
+      29
+    ],
+    [
+      1,
+      6,
+      30
+    ],
+    [
+      7,
+      19,
+      28
+    ],
+    [
+      5,
+      16,
+      27
+    ],
+    [
+      11,
+      17,
+      23
+    ]
+  ],
+  "test_macro_f1": 0.9513787823526263,
+  "test_macro_f1_ci95": [
+    0.9273992382218273,
+    0.9714950371061544
+  ],
+  "test_accuracy": 0.9521547336274178,
+  "confusion_matrix": [
+    [
+      485,
+      4,
+      7,
+      0,
+      0,
+      0
+    ],
+    [
+      16,
+      453,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      8,
+      27,
+      385,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      438,
+      50,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      24,
+      508,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      537
+    ]
+  ],
+  "per_participant": {
+    "2": {
+      "macro_f1": 0.9726327312534209,
+      "accuracy": 0.9735099337748344,
+      "n_windows": 302
+    },
+    "4": {
+      "macro_f1": 0.9682459693166526,
+      "accuracy": 0.9684542586750788,
+      "n_windows": 317
+    },
+    "9": {
+      "macro_f1": 0.8874485932452808,
+      "accuracy": 0.8888888888888888,
+      "n_windows": 288
+    },
+    "10": {
+      "macro_f1": 0.9073766698227197,
+      "accuracy": 0.9081632653061225,
+      "n_windows": 294
+    },
+    "12": {
+      "macro_f1": 0.9592472117436972,
+      "accuracy": 0.959375,
+      "n_windows": 320
+    },
+    "13": {
+      "macro_f1": 0.9735671622823738,
+      "accuracy": 0.9755351681957186,
+      "n_windows": 327
+    },
+    "18": {
+      "macro_f1": 0.9587383940062512,
+      "accuracy": 0.9615384615384616,
+      "n_windows": 364
+    },
+    "20": {
+      "macro_f1": 0.9099277061204442,
+      "accuracy": 0.923728813559322,
+      "n_windows": 354
+    },
+    "24": {
+      "macro_f1": 0.9947179071266663,
+      "accuracy": 0.994750656167979,
+      "n_windows": 381
+    }
+  },
+  "cumulative_explained_variance": 0.9936361129385768,
+  "n_support_vectors": 1899,
+  "train_time_median_s": 0.5285257079813164,
+  "predict_time_median_s": 0.4279014169878792,
+  "predict_time_includes": "scaling + PCA transform + SVM predict on the full test set",
+  "hardware": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "machine": "arm64",
+    "python": "3.13.12",
+    "numpy": "2.4.4",
+    "scikit_learn": "1.8.0",
+    "pandas": "3.0.2"
+  }
+}

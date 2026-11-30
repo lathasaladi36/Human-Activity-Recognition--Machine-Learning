@@ -148,15 +148,15 @@
       "n_windows": 381
     }
   },
-  "train_time_median_s": 0.010929917014436796,
-  "predict_time_median_s": 0.8911374580056872,
+  "train_time_median_s": 0.012126374989748001,
+  "predict_time_median_s": 1.455189625005005,
   "hardware": {
-    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
     "processor": "arm",
     "machine": "arm64",
-    "python": "3.14.2",
-    "numpy": "2.4.6",
+    "python": "3.13.12",
+    "numpy": "2.4.4",
     "scikit_learn": "1.8.0",
-    "pandas": "3.0.3"
+    "pandas": "3.0.2"
   }
 }

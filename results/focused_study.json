@@ -1,0 +1,168 @@
+{
+  "question": "How does the number of PCA components affect macro-F1 and prediction time for an RBF-SVM classifying unseen participants?",
+  "controlled_factor": "PCA n_components",
+  "held_fixed": {
+    "C": 10.0,
+    "gamma": "scale",
+    "scaler": "StandardScaler",
+    "split": "official UCI HAR participant split",
+    "seed": 42
+  },
+  "predict_time_includes": "scaling + PCA transform + SVM predict on the full test set",
+  "results": [
+    {
+      "n_components": "20",
+      "dimension": 20,
+      "C": 10.0,
+      "gamma": "scale",
+      "test_macro_f1": 0.8772902041485074,
+      "ci95_low": 0.8442476393513629,
+      "ci95_high": 0.9063786651047238,
+      "test_accuracy": 0.8788598574821853,
+      "cumulative_explained_variance": 0.7737464760678684,
+      "n_support_vectors": 1803,
+      "train_time_median_s": 0.28326012499746867,
+      "predict_time_median_s": 0.16663154200068675
+    },
+    {
+      "n_components": "50",
+      "dimension": 50,
+      "C": 10.0,
+      "gamma": "scale",
+      "test_macro_f1": 0.9150812309696201,
+      "ci95_low": 0.8772477582867239,
+      "ci95_high": 0.9474715392007623,
+      "test_accuracy": 0.9161859518154055,
+      "cumulative_explained_variance": 0.8751836358316631,
+      "n_support_vectors": 1755,
+      "train_time_median_s": 0.3274467500159517,
+      "predict_time_median_s": 0.2143823340011295
+    },
+    {
+      "n_components": "100",
+      "dimension": 100,
+      "C": 10.0,
+      "gamma": "scale",
+      "test_macro_f1": 0.9387117687970844,
+      "ci95_low": 0.9110818691373824,
+      "ci95_high": 0.9634744348632789,
+      "test_accuracy": 0.9399389209365456,
+      "cumulative_explained_variance": 0.9489150399379718,
+      "n_support_vectors": 1827,
+      "train_time_median_s": 0.39008404201013036,
+      "predict_time_median_s": 0.3229306249995716
+    },
+    {
+      "n_components": "200",
+      "dimension": 200,
+      "C": 10.0,
+      "gamma": "scale",
+      "test_macro_f1": 0.9513787823526263,
+      "ci95_low": 0.9273992382218273,
+      "ci95_high": 0.9714950371061544,
+      "test_accuracy": 0.9521547336274178,
+      "cumulative_explained_variance": 0.9936361129385768,
+      "n_support_vectors": 1899,
+      "train_time_median_s": 0.5215895420114975,
+      "predict_time_median_s": 0.4268763340078294
+    },
+    {
+      "n_components": "561 (no PCA)",
+      "dimension": 561,
+      "C": 10.0,
+      "gamma": "scale",
+      "test_macro_f1": 0.9539526068493674,
+      "ci95_low": 0.9294862526249349,
+      "ci95_high": 0.9749285060523579,
+      "test_accuracy": 0.9548693586698337,
+      "cumulative_explained_variance": 1.0,
+      "n_support_vectors": 1930,
+      "train_time_median_s": 0.7802189579815604,
+      "predict_time_median_s": 1.0266689590062015
+    }
+  ],
+  "per_class_f1": [
+    {
+      "n_components": "20",
+      "WALKING": 0.9145631067961165,
+      "WALKING_UPSTAIRS": 0.8773006134969326,
+      "WALKING_DOWNSTAIRS": 0.8683181225554107,
+      "SITTING": 0.7842720510095643,
+      "STANDING": 0.8411712511091393,
+      "LAYING": 0.978116079923882
+    },
+    {
+      "n_components": "50",
+      "WALKING": 0.9292730844793713,
+      "WALKING_UPSTAIRS": 0.8856243441762854,
+      "WALKING_DOWNSTAIRS": 0.9104477611940298,
+      "SITTING": 0.8771573604060914,
+      "STANDING": 0.9040074557315937,
+      "LAYING": 0.9839773798303487
+    },
+    {
+      "n_components": "100",
+      "WALKING": 0.9621513944223108,
+      "WALKING_UPSTAIRS": 0.9214659685863874,
+      "WALKING_DOWNSTAIRS": 0.9240196078431373,
+      "SITTING": 0.9081527347781218,
+      "STANDING": 0.922077922077922,
+      "LAYING": 0.9944029850746269
+    },
+    {
+      "n_components": "200",
+      "WALKING": 0.9651741293532339,
+      "WALKING_UPSTAIRS": 0.9476987447698745,
+      "WALKING_DOWNSTAIRS": 0.9459459459459459,
+      "SITTING": 0.919202518363064,
+      "STANDING": 0.9321100917431193,
+      "LAYING": 0.9981412639405205
+    },
+    {
+      "n_components": "561 (no PCA)",
+      "WALKING": 0.9640718562874252,
+      "WALKING_UPSTAIRS": 0.9478079331941545,
+      "WALKING_DOWNSTAIRS": 0.9447852760736196,
+      "SITTING": 0.9282700421940928,
+      "STANDING": 0.9406392694063926,
+      "LAYING": 0.9981412639405205
+    }
+  ],
+  "sensitivity": [
+    {
+      "n_components": 20,
+      "frozen_C": 10.0,
+      "frozen_gamma": "scale",
+      "frozen_test_macro_f1": 0.8772902041485074,
+      "retuned_C": 100,
+      "retuned_gamma": 0.0003,
+      "retuned_cv_macro_f1": 0.8799772819836932,
+      "retuned_test_macro_f1": 0.8845658279355842,
+      "retuned_ci95_low": 0.8521983823466489,
+      "retuned_ci95_high": 0.915864622538286,
+      "macro_f1_change": 0.0072756237870768015
+    },
+    {
+      "n_components": 200,
+      "frozen_C": 10.0,
+      "frozen_gamma": "scale",
+      "frozen_test_macro_f1": 0.9513787823526263,
+      "retuned_C": 100,
+      "retuned_gamma": 0.0003,
+      "retuned_cv_macro_f1": 0.9359768735605919,
+      "retuned_test_macro_f1": 0.952756803162469,
+      "retuned_ci95_low": 0.9284319599951584,
+      "retuned_ci95_high": 0.9711665664799708,
+      "macro_f1_change": 0.0013780208098427282
+    }
+  ],
+  "hardware": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "machine": "arm64",
+    "python": "3.13.12",
+    "numpy": "2.4.4",
+    "scikit_learn": "1.8.0",
+    "pandas": "3.0.2"
+  }
+}
